@@ -1,0 +1,36 @@
+{
+  "layers": [
+    {
+      "id": "1",
+      "name": "App Layout",
+      "type": "frame",
+      "isVisible": true,
+      "isLocked": false,
+      "isExpanded": true,
+      "lastModified": "2026-02-05T17:55:08.822Z",
+      "metadata": {
+        "dimensions": {
+          "width": 1200,
+          "height": 800
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "children": [
+        {
+          "id": "2",
+          "name": "Header",
+          "type": "group",
+          "isVisible": true,
+          "isLocked": false,
+          "isExpanded": true,
+          "parentId": "1",
+          "lastModified": "2026-02-05T17:55:08.823Z",
+          "children": []
+        }
+      ]
+    }
+  ]
+}
